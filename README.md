@@ -16,7 +16,7 @@ Simulator Output:
 ```
 
 Main File:
-sim.c
+cache.c
 
 Trace Files:
 MiniFE.txt
