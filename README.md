@@ -19,5 +19,4 @@ Main File:
 cache.c
 
 Trace Files:
-MiniFE.txt
-XSBench.txt
+mediumTest.t
